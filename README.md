@@ -4,7 +4,7 @@ I'm Fırat!
 
 🎓 Software Engineering Student at Fırat University
 
-💻 Interested in Backend Development, Machine Learning, and Container Security
+💻 Passionate about Backend Development, Machine Learning, and Container Security
 
 🚀 Currently building projects with Python, Flask, SQLite, Docker, and Git
 
@@ -14,10 +14,10 @@ I'm Fırat!
 
 * 🎓 Software Engineering Student
 * 🐍 Building backend applications with Python and Flask
-* 🗄️ Learning databases and software architecture
-* 🐳 Exploring Docker and Container Security
-* 🤖 Interested in Machine Learning and AI applications
-* 📚 Continuously improving problem-solving and programming skills
+* 🤖 Interested in Machine Learning applications
+* 🐳 Learning Docker and Container Security
+* 🗄️ Working with relational databases and software architecture
+* 📚 Continuously improving my programming and problem-solving skills
 * 🌍 Open to learning, collaboration, and new opportunities
 
 ---
@@ -31,7 +31,7 @@ I'm Fırat!
 * C
 * C++
 
-### Web & Backend
+### Backend & Web
 
 * Flask
 * HTML
@@ -42,12 +42,15 @@ I'm Fırat!
 * SQLite
 * MySQL
 
+### DevOps & Security
+
+* Docker
+* Trivy
+
 ### Tools
 
 * Git
 * GitHub
-* Docker
-* Trivy
 * VS Code
 
 ### Currently Learning
@@ -62,15 +65,25 @@ I'm Fırat!
 
 ### Credit Risk Prediction System
 
-Machine Learning based web application developed with Python, Flask, SQLite, and Scikit-Learn.
+Machine Learning-based web application developed using Python, Flask, SQLite, and Scikit-Learn for credit risk analysis.
 
-### Container Security Analysis with Trivy
+### Container Security Analysis Using Trivy
 
-Security analysis project focused on vulnerability detection in containerized applications.
+Container security project focused on vulnerability scanning, Docker image analysis, and security improvements using Trivy.
 
 ### C Language Roadmap
 
-Structured learning repository covering C programming concepts with examples.
+Structured learning repository covering C programming concepts with practical examples.
+
+---
+
+## GitHub Goals for 2026
+
+* Build more real-world software projects
+* Improve Backend Development skills
+* Learn modern JavaScript and Node.js
+* Contribute to open-source projects
+* Prepare for internships and junior developer opportunities
 
 ---
 
