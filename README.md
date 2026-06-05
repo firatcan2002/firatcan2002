@@ -91,4 +91,4 @@ Structured learning repository covering C programming concepts with practical ex
 
 📧 Email: [yildirimfirat7@gmail.com](mailto:yildirimfirat7@gmail.com)
 
-🔗 LinkedIn: [www.linkedin.com/in/firat-yildirim-513a4a2b4](http://www.linkedin.com/in/firat-yildirim-513a4a2b4)
+🔗 LinkedIn: [[www.linkedin.com/in/firat-yildirim-513a4a2b4](http://www.linkedin.com/in/firat-yildirim-513a4a2b4)](https://www.linkedin.com/in/f%C4%B1rat-can-y%C4%B1ld%C4%B1r%C4%B1m-513a4a2b4/)
